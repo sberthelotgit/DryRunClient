@@ -1,0 +1,19 @@
+.app {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+
+.page-container {
+  width: min(1100px, 100% - 3rem);
+  margin: 0 auto;
+  padding: 2.2rem 0 2.6rem;
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .page-container {
+    width: min(100%, 100% - 1.4rem);
+    padding-top: 1.2rem;
+  }
+}

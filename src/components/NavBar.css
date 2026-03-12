@@ -1,0 +1,51 @@
+.nav-bar-container {
+    width: min(1100px, 100% - 3rem);
+    margin: 1.5rem auto 0;
+    min-height: 90px;
+    padding: 1rem 1.4rem;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: linear-gradient(150deg, rgba(17, 31, 48, 0.86), rgba(10, 18, 30, 0.95));
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    backdrop-filter: blur(6px);
+}
+
+.brand-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+}
+
+.brand-kicker {
+    color: var(--brand);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+    font-weight: 700;
+}
+
+.brand-title {
+    font-family: "Chakra Petch", "Segoe UI", sans-serif;
+    font-size: 1.7rem;
+    line-height: 1;
+    font-weight: 600;
+}
+
+.brand-caption {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 720px) {
+    .nav-bar-container {
+        width: min(100%, 100% - 1.4rem);
+        margin-top: 0.7rem;
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 0.95rem 1rem;
+    }
+}

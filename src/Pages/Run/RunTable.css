@@ -1,0 +1,46 @@
+.run-table-shell {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: auto;
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.run-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--text);
+    min-width: 520px;
+}
+
+.run-table th,
+.run-table td {
+    text-align: left;
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid rgba(190, 220, 255, 0.12);
+}
+
+.run-table th {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.run-table tbody tr:hover {
+    background: rgba(77, 177, 255, 0.08);
+}
+
+.run-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.run-empty {
+    margin: 0;
+    padding: 1rem;
+    border: 1px dashed rgba(190, 220, 255, 0.22);
+    border-radius: 12px;
+    color: var(--text-muted);
+    text-align: center;
+}
